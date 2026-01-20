@@ -186,7 +186,4 @@ If you like Qurato, consider starring the repo — it helps a lot!
 
 ---
 
-## 👨‍💻 **Made by Utkal**
-
-Built with love, focus, and a desire to learn without noise.
 
